@@ -22,11 +22,6 @@ https://github.com/user-attachments/assets/4b8193de-36fe-45eb-a006-0181a5ea76f6
   <a href="https://vercel.com"><img alt="Vercel" src="https://img.shields.io/badge/Vercel-deployed-000000?style=flat-square&logo=vercel&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://voice-coffee.vercel.app"><strong>Live demo</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://stellar-foxtrot-e63.notion.site/Flash-Agentic-416f1da6863a81e581d0dd4a5069e1e7"><strong>Project page</strong></a>
-</p>
 
 ## What it is
 
@@ -147,8 +142,6 @@ scripts/shoot.mjs     local frame capture against the dev server
 ```
 
 ## Deploy
-
-The public app is [https://voice-coffee.vercel.app](https://voice-coffee.vercel.app).
 
 This repo builds with `npm run build`. `next.config.ts` forwards every `/api/*` request to that deployment, so a local dev server uses the live interpret and token routes. The browser still receives only a short-lived AssemblyAI token and a drink list. It does not receive either API key.
 
